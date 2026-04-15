@@ -16,7 +16,7 @@ function Profile() {
     fetch(`https://dummyjson.com/users/${id}`)
       .then((res) => res.json())
       .then((data) => setUser(data));
-  }, []);
+  }, [navigate]); 
 
   const logout = () => {
     localStorage.clear();
